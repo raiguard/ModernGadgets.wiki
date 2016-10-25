@@ -1,0 +1,1 @@
+This is the future home of the ModernGadgets setup tutorial. Maybe. Currently experimenting with a dedicated website vs. using GitHub's wiki functionality.
