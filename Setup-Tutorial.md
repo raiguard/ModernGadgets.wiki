@@ -1,3 +1,5 @@
+**THIS ARTICLE IS A WORK-IN-PROGRESS.**
+
 Welcome to ModernGadgets! This short tutorial will guide you through setting up HWiNFO for your system. HWiNFO is a free, highly flexible system monitoring tool, which ModernGadgets utilizes to gather CPU temperatures and GPU information. If you have not already done so, click [here](https://www.hwinfo.com/download.php) to download it.
 
 ## Configuring HWiNFO
@@ -15,3 +17,27 @@ First, here's an overview of the tools you will be using:
 **HWiNFO Configuration Tool:** To access this tool, click the wrench icon on any of the gadgets, and click _HWiNFO Config Tool_. Here is where you will enter Sensor IDs. 
 
 **HWiNFO Shared Memory Viewer:** This tool is accessed by clicking the HWiNFO logo in the configuration tool. This application shows you a list of all HWiNFO sensors, and by clicking on them, gives you the necessary values that you will be typing in the configuration tool.
+
+For this example, we will be configuring the GPU temperature for GPU meter. Navigate to the GPU Meter section of the config tool, and open the Shared Memory Viewer.
+
+In the SMV, you will see many sensor groups. These groups all have a unique "sensor ID" that correlates to them. Find your GPU in the list of groups and click the + button to expand the group. In this group, you will find a sensor reading something akin to "GPU Temperature" (it could be slightly different depending on your system). Find this value, and click on it.
+
+Now you will see the following:
+
+_insert image here_
+
+In the configuration tool, you will find "Sensor ID" and "Sensor Instance" boxes. These values will be used for every reading in this group. Copy/paste the sensor ID value in the SMV into the sensor ID box in the config skin, then hit enter. This will input the new value and save it to ModernGadgets' global settings file. Do the same for the sensor instance.
+
+Now, every reading in the GPU group will have a different "entry ID" that you will want to copy from the SMV into the config skin. Copy the entry ID for GPU temperature in the SMV, and paste it into the "GPU Temp." box in the config tool. Once this is done, click the refresh icon to refresh GPU meter. If you did things correctly, it should now be displaying the correct GPU temperature!
+
+Continue copying the entry IDs from the SMV into their respective places in the config skin. Once you have finished, hit refresh again, and GPU Meter should be working!
+
+If, after doing this, you are still seeing negative values or error messages, double-check that you configured HWiNFO's settings as described above. If you're still having problems, make sure you have correctly input every sensor ID, sensor instance, and entry ID you need. If all else fails, ask for help.
+
+### A Note about Auto-Filled IDs
+CPU Meter deals with many threads, up to 20. Because of this, for the core temperature and clock speed values, you will only copy the value for core 0 ("Core 1" in the gadget itself), and a small LUA script will automatically set the values for all cores. If you find that this doesn't work correctly, you can manually edit those values by navigating to ModernGadgets' settings directory (accessed through the gadget manager) and editing "GlobalSettings.inc".
+
+## Wrapping Up
+This guide was meant to introduce you to configuring the HWiNFO plugin. If you have any further queries, please don't hesitate to ask! Making an issue on ModernGadgets' GitHub would be preferred, but you can also comment on ModernGadgets' DeviantArt post or Rainmeter Forums post.
+
+Thank you for using ModernGadgets!
