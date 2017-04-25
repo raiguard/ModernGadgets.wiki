@@ -50,4 +50,6 @@ HWiNFO has a vast multitude of sensors, and sometimes those sensors can change w
 
 If it is still not working, double-check that you have configured HWiNFO itself as described above, and make sure it is actually running.
 
-Beyond this point, if you are still having issues, it would be a good idea to submit an issue to ModernGadgets' GitHub. Some helpful information you could attach is a copy of the HWiNFO SMV dump file. _[TODO | SMV DUMP INSTRUCTIONS]_ Another file you should include is the global settings file, which can be found in ModernGadgets' settings directory: `Skins\ModernGadgets\@Resources\Settings\GlobalSettings.inc`. Including these two files will significantly increase your chances of getting your problem solved.
+Beyond this point, if you are still having issues, it would be a good idea to submit an issue to ModernGadgets' GitHub. Some helpful information you could attach is a copy of the HWiNFO SMV dump file. To create a dump, right-click on the SMV's title bar and click `About`. You will see a button to create a dump. Once you click it, the dump will be created and it will open the folder it's contained in automatically.
+
+Another file you should include is the global settings file, which can be found in ModernGadgets' settings directory: `Skins\ModernGadgets\@Resources\Settings\GlobalSettings.inc`. Including these two files will significantly increase your chances of getting your problem solved.
