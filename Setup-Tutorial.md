@@ -1,5 +1,3 @@
-**THIS ARTICLE IS A WORK-IN-PROGRESS.**
-
 This guide will give you a rundown on how to configure HWiNFO for use with ModernGadgets. HWiNFO is a free, highly flexible system monitoring tool, which ModernGadgets utilizes to gather CPU temperatures and GPU information. If you have not already done so, click [here](https://www.hwinfo.com/download.php) to download it.
 
 ## Configuring HWiNFO
@@ -34,7 +32,7 @@ In the SMV, you will see many sensor groups. These groups all have a unique _Sen
 
 Now you will see the following:
 
-_TODO | IMAGE: SMV EXAMPLE 1_
+![](https://github.com/iamanai/ModernGadgets/blob/master/docs/hwinfo4.png)
 
 In the configuration tool, you will find _Sensor ID_ and _Sensor Instance_ boxes. These values will be used for every reading in this group. Copy/paste the _Sensor ID_ value in the SMV into the _Sensor ID_ box in the config skin, then hit enter. This will input the new value and save it to ModernGadgets' global settings file. Do the same for the sensor instance.
 
