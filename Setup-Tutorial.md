@@ -40,8 +40,8 @@ Now, every reading in the GPU group will have a different _Entry ID_ that you wi
 
 Continue copying the entry IDs from the SMV into their respective places in the config skin. Once you have finished, hit refresh again, and GPU Meter should be working!
 
-### CPU Meter Auto-Filled IDs
-CPU Meter deals with many threads, up to 32. Because of this, for the core temperature and clock speed values, you will only copy the value for core 0, and a small LUA script will automatically set the values for all cores. If you find that this doesn't work correctly, you can manually edit those values by navigating to ModernGadgets' settings directory and editing the global settings file: `Skins\ModernGadgets\@Resources\Settings\GlobalSettings.inc`.
+### CPU Meter Cores ###
+CPU Meter supports any number of threads up to 32 depending on what CPU you have. Because of this, you will need to input a separate entry ID for every physical core. However, even if you have 32 threads, the CPU only has 16 actual cores, so there are only 16 values for you to enter (0-15). If you have an eight-thread CPU with four cores, you will only need to input values for cores 0-3 in the config tool. Please keep this in mind when configuring.
 
 ## Troubleshooting
 HWiNFO has a vast multitude of sensors, and sometimes those sensors can change without warning. I myself have had my GPU sensor instance change 3 times since I started using HWiNFO. If the gadgets begin displaying zeros or values that don't make sense, go through the configuration process again to make sure nothing has changed.
