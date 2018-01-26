@@ -1,6 +1,6 @@
 A common issue lots of people may have is that Disks Meter doesn't report any reads/writes, and shows the R/W time to be 100%, constantly, for all connected disks. This is caused by a corruption in the PerfMon database, and is quite easy to fix.
 
-First, open Command Prompt as administrator. Type in the following, in order:
+First, open Command Prompt or PowerShell as administrator. Type in the following, in order:
 
     cd c:\windows\system32
     lodctr /R
