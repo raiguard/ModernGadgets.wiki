@@ -11,6 +11,6 @@ You should then see `Info: Successfully rebuilt performance counter setting from
 
 Overall, it should look like this:
 
-_TODO: CMD IMAGE_
+![](https://github.com/raiguard/ModernGadgets/blob/master/docs/disks-meter-troubleshooting-powershell.png)
 
 Once you've done this, refresh (middle-click) Disks Meter, and everything should be working! If it doesn't work right away, try rebooting your PC.
