@@ -36,7 +36,7 @@ Now you will see the following:
 
 In the configuration tool, you will find _Sensor ID_ and _Sensor Instance_ boxes. These values will be used for every reading in this group. Copy/paste the _Sensor ID_ value in the SMV into the _Sensor ID_ box in the config skin, then hit enter. This will input the new value and save it to ModernGadgets' global settings file. Do the same for the sensor instance.
 
-Now, every reading in the GPU group will have a different _Entry ID_ that you will want to copy from the SMV into the config skin. Copy the entry ID for GPU temperature in the SMV, and paste it into the _GPU Temp._ box in the config tool. Once this is done, click the refresh icon in the SMV to refresh GPU meter. If you did things correctly, it should now be displaying the correct GPU temperature (you might want to use the sensors window to cross-compare, if you want to be sure).
+Now, every reading in the GPU group will have a different _Entry ID_ that you will want to copy from the SMV into the config skin. Copy the entry ID for GPU temperature in the SMV, and paste it into the _GPU Temp._ box in the config tool. Once this is done, click the refresh icon in the config tool to refresh GPU meter. If you did things correctly, it should now be displaying the correct GPU temperature (you might want to use the sensors window to cross-compare, if you want to be sure).
 
 Continue copying the entry IDs from the SMV into their respective places in the config skin. Once you have finished, hit refresh again, and GPU Meter should be working!
 
