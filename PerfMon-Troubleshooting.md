@@ -17,4 +17,4 @@ Overall, it should look like this:
 
 If either of the `lodctr /R` commands throw an error, simply do it again and it should work the second time around.
 
-Once you've done this, refresh (middle-click) Disks Meter, and everything should be working! If it doesn't work right away, try rebooting your PC.
+Once you've done this, refresh (middle-click) the affected gadgets, and everything should be working! If it doesn't work right away, try rebooting your PC.
