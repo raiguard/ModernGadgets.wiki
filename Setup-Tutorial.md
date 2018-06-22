@@ -3,7 +3,7 @@ This guide will give you a rundown on how to configure HWiNFO for use with Moder
 ## Configuring HWiNFO
 Once HWiNFO is installed, run it and click `Settings` in the welcome dialog. Configure your options as shown below. Pay extra attention to the highlighted options - they're very important!
 
-![](https://github.com/iamanai/ModernGadgets/blob/master/docs/hwinfo3.jpg)
+![](https://github.com/raiguard/ModernGadgets/blob/master/Wiki/hwinfo3.jpg)
 
 Once this is done, click `Ok`, then click `Run` to run the program. If you configured it as per the above image, HWiNFO will automatically start every time you log in. Please keep in mind that Rainmeter might load before HWiNFO, so don't fret if your gadgets display HWiNFO connection errors when you first log in. They will refresh automatically once HWiNFO is up and running.
 
@@ -32,7 +32,7 @@ In the SMV, you will see many sensor groups. These groups all have a unique _Sen
 
 Now you will see the following:
 
-![](https://github.com/iamanai/ModernGadgets/blob/master/docs/hwinfo4.png)
+![](https://github.com/raiguard/ModernGadgets/blob/master/Wiki/hwinfo4.png)
 
 In the configuration tool, you will find _Sensor ID_ and _Sensor Instance_ boxes. These values will be used for every reading in this group. Copy/paste the _Sensor ID_ value in the SMV into the _Sensor ID_ box in the config skin, then hit enter. This will input the new value and save it to ModernGadgets' global settings file. Do the same for the sensor instance.
 
