@@ -13,7 +13,7 @@ You should then see `Info: Successfully rebuilt performance counter setting from
 
 Overall, it should look like this:
 
-![](https://github.com/raiguard/ModernGadgets/blob/master/docs/disks-meter-troubleshooting-powershell.png)
+![](https://github.com/raiguard/ModernGadgets/blob/master/Wiki/disks-meter-troubleshooting-powershell.png)
 
 If either of the `lodctr /R` commands throw an error, simply do it again and it should work the second time around.
 
