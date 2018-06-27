@@ -1,5 +1,3 @@
-(This article is a work-in-progress)
-
 SpeedFan is a popular tool for monitoring and controlling system fan speeds. Incidentally, it can also be used to monitor your CPU temperature and fan speed. However, you do need to configure some values for it to work correctly.
 
 First, open the SpeedFan application, and click on the `Configure` button. This will open a window showing all of the sensor readings that SpeedFan has access to. By default, it will open to the `Temperatures` tab.
