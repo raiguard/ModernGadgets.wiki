@@ -5,7 +5,7 @@ This guide will give you a rundown on how to configure HWiNFO for use with Moder
 ## Configuring HWiNFO
 Once HWiNFO is installed, run it and click `Settings` in the welcome dialog. Configure your options as shown below. Pay extra attention to the highlighted options - they're very important!
 
-![](https://github.com/raiguard/ModernGadgets/blob/master/Wiki/hwinfo3.jpg)
+![](https://github.com/raiguard/ModernGadgets/blob/master/Wiki/hwinfo-settings.png)
 
 Once this is done, click `Ok`, then click `Run` to run the program. If you configured it as per the above image, HWiNFO will automatically start every time you log in. Please keep in mind that Rainmeter might load before HWiNFO, so don't fret if your gadgets display HWiNFO connection errors when you first log in. They will refresh automatically once HWiNFO is up and running.
 
@@ -19,25 +19,21 @@ The HWiNFO plugin itself uses hexadecimal sensor IDs to determine which readings
 ### An Example
 For this example, we will be configuring the GPU Temperature for GPU Meter. Open the GPU Meter settings skin and click the `Open Shared Memory Viewer` button. You will see the following:
 
-_TODO: SMV CONFIG IMAGE 1_
+![](https://github.com/raiguard/ModernGadgets/blob/master/Wiki/hwinfo-smv-1.png)
 
 On the left side, you will see a list of all of the sensors that HWiNFO has available. On the right is a list of sensors needed by ModernGadgets. HWiNFO Configuration consists simply of finding the correct sensor on the left side and correlating it with the appropriate sensor on the right.
 
-For this tutorial we will only be worrying about the _GPU0_ tab. For an explanation on using multiple GPUs, click here (_TODO: Add link_).
+For this tutorial we will only be worrying about the _GPU0_ tab. If you are using multiple GPU Meters to monitor a multi-gpu setup, simply configure the values in the corresponding tab of the SMV for each GPU Meter.
 
-First, click the _GPU Temperature_ item in the list on the right. You will need to find your GPU in the list of sensors on the left. Find your GPU, then click the `+` button to expand the group. Somewhere in that list will be a reading called _GPU Temperature_ or something like unto it. 
+First, click the _GPU Temperature_ item in the list on the right. You will need to find your GPU in the list of sensors on the left. Find your GPU, then click the `+` button to expand the group. Somewhere in that list should be a reading called _GPU Temperature_ or something like unto it.
 
-Next, navigate
+![](https://github.com/raiguard/ModernGadgets/blob/master/Wiki/hwinfo-smv-2.png)
 
-Now you will see the following:
+Once you have found the _GPU Temperature_ in the list of HWiNFO sensors, click it, then click the `Update` button in the lower right-hand corner of the SMV. This will update the hexadecimal values needed for that sensor.
 
-_TODO: SMV CONFIG IMAGE 2_
+Repeat this process for each of the sensors in the list on the right. If you find that you don't have one of the sensors, simply skip it, then disable that part of the gadget in the gadget's settings skin. Once you have finished, close the SMV, and click the refresh icon next to the HWiNFO tutorial button to refresh the gadget.
 
-
-
-Now, every reading in the GPU group will have a different _Entry ID_ that you will want to copy from the SMV into the config skin. Copy the entry ID for GPU temperature in the SMV, and paste it into the _GPU Temp._ box in the config tool. Once this is done, click the refresh icon in the config tool to refresh GPU meter. If you did things correctly, it should now be displaying the correct GPU temperature (you might want to use the sensors window to cross-compare, if you want to be sure).
-
-Continue copying the entry IDs from the SMV into their respective places in the config skin. Once you have finished, hit refresh again, and GPU Meter should be working!
+Each gadget that uses HWiNFO will have an `Open Shared Memory Viewer` button in its settings skin. Make certain you configure all of the gadgets that use HWiNFO. 
 
 ### CPU Meter Cores vs. Threads ###
 CPU Meter supports any number of threads, up to 64, depending on what CPU you have. Because of this, you will need to input a separate entry ID for every physical core. However, most CPUs these days are hyperthreaded, meaning that what shows up in CPU Meter as 2 cores is really only 1 core. Thus, there is a high chance that you will only see half the number of cores that show up in CPU Meter, in the SMV. This is perfectly normal.
@@ -47,6 +43,6 @@ HWiNFO has a vast multitude of sensors, and sometimes those sensors can change w
 
 If it is still not working, double-check that you have configured HWiNFO itself as described above, and make sure it is actually running.
 
-Beyond this point, if you are still having issues, it would be a good idea to submit an issue to ModernGadgets' GitHub. Some helpful information you could attach is a copy of the HWiNFO SMV dump file. To create a dump, right-click on the SMV's title bar and click `About`. You will see a button to create a dump. Once you click it, the dump will be created and it will open the folder it's contained in automatically.
+Beyond this point, if you are still having issues, it would be a good idea to submit an issue to ModernGadgets' GitHub. Some helpful information you could attach is a copy of the HWiNFO SMV dump file. To create a dump, click `File -> Create Memory Dump`. Once you click it, the dump will be created and it will open the folder it's contained in automatically.
 
-Another file you should include is the global settings file, which can be found in ModernGadgets' settings directory: `Skins\ModernGadgets\@Resources\Settings\GlobalSettings.inc`. Including these two files will significantly increase your chances of getting your problem solved.
+Another file you should include is the settings folder, found in `ModernGadgets\@Resources\Settings`. Right-click this folder, zip it, and attach it when you create the issue.
