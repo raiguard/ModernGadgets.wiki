@@ -17,9 +17,7 @@ The HWiNFO plugin itself uses hexadecimal sensor IDs to determine which readings
 - Your PC may not have all the sensors required for ModernGadgets. If you do not have a specific sensor (i.e. CPU Fan Speed), you can disable that part of the gadget in the gadget's config skin.
 - On most laptops, the GPU fan sensor is kept under the motherboard group.
 ### An Example
-For this example, we will be configuring the GPU Temperature for GPU Meter. Open the GPU Meter settings skin and click the `Open Shared Memory Viewer` button. You will see the following:
-
-![](https://github.com/raiguard/ModernGadgets/blob/master/Wiki/hwinfo-smv-1.png)
+For this example, we will be configuring the GPU Temperature for GPU Meter. Open the GPU Meter settings skin and click the `Open Shared Memory Viewer` button.
 
 On the left side, you will see a list of all of the sensors that HWiNFO has available. On the right is a list of sensors needed by ModernGadgets. HWiNFO Configuration consists simply of finding the correct sensor on the left side and correlating it with the appropriate sensor on the right.
 
@@ -27,9 +25,9 @@ For this tutorial we will only be worrying about the _GPU0_ tab. If you are usin
 
 First, click the _GPU Temperature_ item in the list on the right. You will need to find your GPU in the list of sensors on the left. Find your GPU, then click the `+` button to expand the group. Somewhere in that list should be a reading called _GPU Temperature_ or something like unto it.
 
-![](https://github.com/raiguard/ModernGadgets/blob/master/Wiki/hwinfo-smv-2.png)
-
 Once you have found the _GPU Temperature_ in the list of HWiNFO sensors, click it, then click the `Update` button in the lower right-hand corner of the SMV. This will update the hexadecimal values needed for that sensor.
+
+![](https://github.com/raiguard/ModernGadgets/blob/master/Wiki/hwinfo-smv-gif-1.gif)
 
 Repeat this process for each of the sensors in the list on the right. If you find that you don't have one of the sensors, simply skip it, then disable that part of the gadget in the gadget's settings skin. Once you have finished, close the SMV, and click the refresh icon next to the HWiNFO tutorial button to refresh the gadget.
 
