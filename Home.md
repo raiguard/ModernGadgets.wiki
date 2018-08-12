@@ -1,9 +1,16 @@
-THIS ARTICLE IS A WORK IN PROGRESS
+# **THIS ARTICLE IS A WORK IN PROGRESS**
 
 Welcome to the ModernGadgets Wiki! This wiki will guide you through the features of ModernGadgets and thr steps involved in setting up the suite properly.
 
-# Overview
-As you know, ModernGadgets is a set of sleep, minimalist, information-dense gadgets that are designed to fit right into your modern desktop. They are at once compact, beautiful, and functional. Each gadget also includes a slew of options that you can customize to your liking.
+## First-Time Setup
+There are several things you will need to know about / configure when you first start to use ModernGadgets. Below is a list of tutorials on those subjects.
+
+[HWiNFO Configuration](https://github.com/raiguard/ModernGadgets/wiki/HWiNFO-Configuration)  
+[SpeedFan Configuration](https://github.com/raiguard/ModernGadgets/wiki/SpeedFan-Configuration)  
+[PerfMon Troubleshooting](https://github.com/raiguard/ModernGadgets/wiki/PerfMon-Troubleshooting)  
+[NetMonitor Setup](https://github.com/raiguard/ModernGadgets/wiki/NetMonitor-Setup)
+
+(Note: This page will be changed in the future to guide the user through what these features are and then link to the separate pages)
 
 ## Gadget Overviews
 ### Chronometer
@@ -45,3 +52,4 @@ This gadget displays information about process usage. It can show up to 10 proce
 Customization includes toggling specific elements (average usage in gadget header, process usage bars, etc.), number of processes to display, toggling between CPU and GPU mode, and editing the process blacklist, as well as color customization.
 
 ## Customization
+(coming soon!)
