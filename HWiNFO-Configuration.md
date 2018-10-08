@@ -13,15 +13,15 @@ Once this is done, click `Ok`, then click `Run` to run the program. If you confi
 The HWiNFO plugin itself uses hexadecimal sensor IDs to determine which readings to use. These IDs need to be manually configured by the user in order to work properly. If this is your first time using ModernGadgets, it is a good idea to go through the configuration process even if the gadgets appear to be displaying correct values. And obviously, if the gadgets are displaying inaccurate values, you need to go through the process as well.
 
 ### Before you Begin
-- In computer language, numbered lists start with 0 instead of 1. What this means is that what is labeled as _Core 0_ in HWiNFO corresponds to _Core 1_ in CPU Meter. Please keep this in mind when configuring IDs.
+- In computer language, indexes start with 0 instead of 1. What this means is that what is labeled as _Core 0_ in HWiNFO corresponds to _Core 1_ in CPU Meter.
 - Your PC may not have all the sensors required for ModernGadgets. If you do not have a specific sensor (i.e. CPU Fan Speed), you can disable that part of the gadget in the gadget's config skin.
 - On most laptops, the GPU fan sensor is kept under the motherboard group.
 ### An Example
 For this example, we will be configuring the GPU Temperature for GPU Meter. Open the GPU Meter settings skin and click the `Open Shared Memory Viewer` button.
 
-On the left side, you will see a list of all of the sensors that HWiNFO has available. On the right is a list of sensors needed by ModernGadgets. HWiNFO Configuration consists simply of finding the correct sensor on the left side and correlating it with the appropriate sensor on the right.
+On the left side, you will see a list of all of the sensors that HWiNFO has available. On the right is a list of sensors needed by ModernGadgets. HWiNFO Configuration consists simply of selecting an item on the right side, finding the corresponding sensor on the left, and clicking `Update` to write in thr IDs.
 
-For this tutorial we will only be worrying about the _GPU0_ tab. If you are using multiple GPU Meters to monitor a multi-gpu setup, simply configure the values in the corresponding tab of the SMV for each GPU Meter.
+For this tutorial we will only be worrying about the _GPU0_ tab. If you are using multiple GPU Meters to monitor a multi-gpu setup, simply configure the values in the corresponding tab of the SMV for each GPU Meter. For more information on using multiple GPU Meters, click here (TODO: Add link).
 
 First, click the _GPU Temperature_ item in the list on the right. You will need to find your GPU in the list of sensors on the left. Find your GPU, then click the `+` button to expand the group. Somewhere in that list should be a reading called _GPU Temperature_ or something like unto it.
 
@@ -34,7 +34,7 @@ Repeat this process for each of the sensors in the list on the right. If you fin
 Each gadget that uses HWiNFO will have an `Open Shared Memory Viewer` button in its settings skin. Make certain you configure all of the gadgets that use HWiNFO. 
 
 ### CPU Meter Cores vs. Threads ###
-CPU Meter supports any number of threads, up to 64, depending on what CPU you have. Because of this, you will need to input a separate entry ID for every physical core. However, most CPUs these days are hyperthreaded, meaning that what shows up in CPU Meter as 2 cores is really only 1 core. Thus, there is a high chance that you will only see half the number of cores that show up in CPU Meter, in the SMV. This is perfectly normal.
+CPU Meter supports any number of threads, up to 64, depending on what CPU you have. Because of this, you will need to input a separate entry ID for every physical core. However, most CPUs these days are hyperthreaded, meaning that what shows up in CPU Meter as 2 cores is really only 1 core. Thus, there is a high chance that you will only see half the number of cores that show up in CPU Meter, in the SMV. This is perfectly normal, and you only need to configure the threads that are in the SMV.
 
 ## Troubleshooting
 HWiNFO has a vast multitude of sensors, and sometimes those sensors can change without warning. I myself have had my GPU sensor instance change 3 times since I started using HWiNFO. If the gadgets begin displaying zeros or values that don't make sense, go through the configuration process again to make sure nothing has changed.
