@@ -1,5 +1,3 @@
-**THIS PAGE IS FOR A BETA VERSION OF MODERNGADGETS, AND DOES NOT PERTAIN TO THE CURRENT RELEASE.**
-
 [Originally written by SilverAzide.](https://comments.deviantart.com/1/522574269/4563570629)
 
 ### INFO: Network statistics monitoring
