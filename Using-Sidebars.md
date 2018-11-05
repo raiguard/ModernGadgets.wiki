@@ -6,6 +6,7 @@ To prevent maximized windows from covering the Sidebars, ModernGadgets has to ch
 2. Fullscreening an application (dedicated fullscreen, not borderless windowed)
 3. Changing any screen position or resolution settings
 4. Waking your PC from sleep mode
+
 If any of these things happen, the Sidebars will no longer work properly. An automatic solution is being worked on, but for now, you'll have to refresh Rainmeter to fix it.
 
 To be continued...
