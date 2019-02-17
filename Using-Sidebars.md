@@ -9,7 +9,7 @@ To prevent maximized windows from covering the Sidebars, ModernGadgets has to ch
 
 If any of these things happen, your sidebars will become covered by maximized windows, and the sidebar's mask will always show. To fix this, you mush refresh Rainmeter by right-clicking on Rainmeter's system tray icon, and clicking `Refresh All`.
 
-## Configuring Sidebars
+### Configuring Sidebars
 To configure a sidebar, all you need to do is click the `Setup Sidebar` button. This will open a separate interface that will contain the changeable settings, as well as open a preview of where the sidebar will be placed:
 
 ![](https://github.com/raiguard/ModernGadgets/blob/master/Wiki/using-sidebars-1.png)
@@ -29,3 +29,6 @@ Following is an overview of each setting:
 `Mask Transparency`: How opaque/transparent the mask is. Setting this to 255 will completely hide your desktop background.
 
 Once you have configured your sidebar, click the `Apply Changes` button. This will completely refresh Rainmeter, apply the new desktop work area, and enable the maximized window detection meters. Depending on how many gadgets or other Rainmeter skins you have open at the time, this may take a few seconds.
+
+### Final Remarks
+Along with the work area being reset, there is another technical flaw with sidebars: they cannot automatically adjust if you change the `scale` setting. If you change the gadget scale factor, you will need to click `Edit Sidebar` and click `Apply Changes` again to apply the new scale to the desktop work area.
