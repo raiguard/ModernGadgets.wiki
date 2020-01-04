@@ -12,6 +12,7 @@ The HWiNFO plugin itself uses hexadecimal sensor IDs to determine which readings
 
 ### Before you Begin
 - In computer language, indexes start with 0 instead of 1. What this means is that what is labeled as _Core 0_ in HWiNFO corresponds to _Core 1_ in CPU Meter.
+- Most processors on the market today are _hyperthreaded_, meaning that there are two "logical" cores per one "physical" core on the die. CPU Meter displays _logical_ cores, while HWiNFO tracks _physical_ cores. For example, your CPU might have twelve cores, but HWiNFO will only show six. This means that your CPU is hyperthreaded.
 - Your PC may not have all the sensors required for ModernGadgets. If you do not have a specific sensor (i.e. CPU Fan Speed), you can disable that part of the gadget in the gadget's config skin.
 - On most laptops, the GPU fan sensor is kept under the motherboard group.
 ### An Example
