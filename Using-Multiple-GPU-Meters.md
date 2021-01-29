@@ -4,8 +4,6 @@ First, you will need to configure the HWiNFO IDs for each GPU. HWiNFO will class
 
 Once configuration is complete, simply click the toggle buttons in the GPU Meter settings skin to activate the additional GPU Meters.
 
-(TODO: Add gif)
-
 You may have noticed that the new GPU Meters are all at default settings! This is because while the code between the gadgets is shared, the settings are not. To configure an individual gadget's settings, click the `Open Config File` button next to that gadget's toggle button.
 
 Most settings are simple `0/1` settings, and you can set them accordingly. The `cpuName` setting is a special case. If set to `auto`, it will use the GPU name retrieved from HWiNFO. If you set it to any other value besides `auto`, it will use the value that you set.
