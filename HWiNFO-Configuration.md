@@ -1,3 +1,6 @@
+# THIS GUIDE IS OUT OF DATE AND IS ACTIVELY BEING REWRITTEN. UNTIL THEN, USE [THIS LINK](https://docs.rainmeter.net/tips/hwinfo/) TO SET UP HWiNFO.
+
+
 This guide will give you a rundown on how to configure HWiNFO for use with ModernGadgets. HWiNFO is a free, highly flexible system monitoring tool, which ModernGadgets utilizes to gather CPU temperatures and GPU information. If you have not already done so, click [here](https://www.hwinfo.com/download.php) to download it.
 
 ## Configuring HWiNFO
